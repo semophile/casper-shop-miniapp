@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "static": {
+    // сборка мини-аппа
+    "source": "dist",
+    // файлы Vite с хэшем в имени можно кэшировать навсегда
+    "immutable": ["/assets/*"]
+  }
+}
